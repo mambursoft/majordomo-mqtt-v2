@@ -2,7 +2,7 @@
   "name": "mqtt",
   "title": "MQTT v2",
   "module_name": "mqtt",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "category": "devices",
   "author": "mambursoft",
   "support": "https://github.com/mambursoft/majordomo-mqtt-v2/issues",
